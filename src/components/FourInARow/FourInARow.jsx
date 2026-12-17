@@ -275,7 +275,7 @@ function FourInARow() {
                 <h2>הגדרות המשחק</h2><div className="settings-row">
 
                 <div>
-                    <label>מספר שורות (4–20):</label>
+                    <label>  אורך הלוח: </label>
 
                     <input
                         type="number"
@@ -287,7 +287,7 @@ function FourInARow() {
                 </div>
 
                 <div>
-                    <label>מספר עמודות (4–20):</label>
+                    <label> רוחב הלוח: </label>
 
                     <input
                         type="number"
@@ -303,7 +303,7 @@ function FourInARow() {
                 <div className="settings-row">
 
                     <div>
-                        <label>צבע השחקן הראשון:</label>
+                        <label> צבע השחקן הראשון: </label>
 
                         <select
                             value={color1}
@@ -328,7 +328,7 @@ function FourInARow() {
                     </div>
 
                     <div>
-                        <label>צבע השחקן השני:</label>
+                        <label>צבע השחקן השני: </label>
 
                         <select
                             value={color2}
